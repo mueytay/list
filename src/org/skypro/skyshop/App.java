@@ -48,11 +48,10 @@ public class App {
         productbasket.printBasket();
         System.out.println("Поиск 'персик'");
        List<Searchable>  results = engine.search("персик");
-       // int count = 0;
         for (Searchable item : results) {
             if (item != null) {
                 System.out.println(item.getStringRepresentation());
-             //   count++;
+
             }
         }
 
@@ -62,7 +61,7 @@ public class App {
         for (Searchable item : results1) {
             if (item != null) {
                 System.out.println(item.getStringRepresentation());
-              //  count++;
+
             }
         }
         try {

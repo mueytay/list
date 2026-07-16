@@ -11,6 +11,7 @@ public class DiscountedProduct extends Product {
     public DiscountedProduct(String name, double basePrice, int discount) {
         super(name);
         if (basePrice <= 0) {
+
             throw new IllegalArgumentException(" Базовая цена должна быть строго больше 0");
         }
         if (discount < 0 || discount > 100) {

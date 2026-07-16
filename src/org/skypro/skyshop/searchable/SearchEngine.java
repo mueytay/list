@@ -17,18 +17,14 @@ private  final LinkedList<Searchable> items;
 
 
     public List<Searchable> search(String searchTherm) {
-       //Searchable[] results = new Searchable[5];
+
         LinkedList<Searchable> results = new LinkedList<>();
-       // int resultindex = 0;
+
         for (Searchable item : items) {
             if (item != null && item.getSearchTerm().toLowerCase().contains(searchTherm.toLowerCase())) {
-               // results.set(resultindex, item);
-               // resultindex++;
-               // System.out.println(item.getStringRepresentation());
+
 results.add(item);
-              //  if (resultindex >= 5) {
-               //     break;
-              //  }
+
             }
 
         }
@@ -36,10 +32,7 @@ results.add(item);
         return results;
     }
     public void  add(Searchable searchable) {
-       // if (currentindex < items.size()) {
-           // items.set(currentindex, searchable);
-          //  currentindex++;
-       // }
+
         items.add(searchable);
     }
     public  Searchable findMostlyMatch(String search) throws BestResultNotFound {
@@ -48,7 +41,7 @@ results.add(item);
 
         for (Searchable item : items){
             if (item != null){
-               // String text = item.getSearchTerm();
+
 
                 int count = countOccurences(item.getSearchTerm(),search);
 
